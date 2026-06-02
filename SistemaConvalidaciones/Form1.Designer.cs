@@ -34,11 +34,12 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(374, 75);
+            label1.Location = new Point(372, 200);
             label1.Name = "label1";
             label1.Size = new Size(54, 15);
             label1.TabIndex = 0;
             label1.Text = "Proyecto";
+            label1.Click += label1_Click;
             // 
             // Form1
             // 
